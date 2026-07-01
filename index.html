@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fde0e9" />
+  <meta name="description" content="Share your experience — we'd love your feedback!" />
+  <title>Leave a Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="splash-active">
+  <!-- Liquid opening splash -->
+  <div class="splash" id="splash" aria-hidden="false">
+    <div class="splash__panel">
+      <div class="splash__logo-wrap">
+        <img class="splash__logo" id="splashLogo" src="assets/matcha-way-logo.png" alt="Matcha Way" />
+        <p class="splash__brand-name" id="splashBrandName" hidden></p>
+      </div>
+    </div>
+    <div class="splash__liquid-edge" aria-hidden="true">
+      <svg class="splash__wave splash__wave--1" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z" fill="currentColor"/>
+      </svg>
+      <svg class="splash__wave splash__wave--2" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,80 C360,20 720,100 1080,56 C1260,36 1380,72 1440,80 L1440,120 L0,120 Z" fill="currentColor"/>
+      </svg>
+    </div>
+  </div>
+
+  <main class="page" id="app">
+    <!-- Header with hero image -->
+    <header class="hero" id="hero">
+      <div class="hero__image-wrap">
+        <img
+          class="hero__image"
+          id="heroImage"
+          src="assets/matcha-way-storefront.png"
+          alt=""
+        />
+      </div>
+    </header>
+
+    <!-- Main content card -->
+    <div class="content-card">
+      <section class="info-card">
+        <h1 class="info-card__title" id="businessName">Matcha Way</h1>
+        <p class="info-card__subtitle" id="businessSubtitle">
+          Tell us how was your experience at Matcha Way
+        </p>
+        <a
+          class="instagram-link"
+          id="instagramLink"
+          href="https://instagram.com/matchaway"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="instagram-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          <span id="instagramHandle">@matchaway</span>
+        </a>
+      </section>
+
+      <form class="feedback-form" id="feedbackForm" novalidate>
+        <div class="stars" id="stars" role="radiogroup" aria-label="Rate your experience">
+          <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
+          <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
+          <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
+          <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
+          <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
+        </div>
+
+        <label class="comment-label" for="comment">Comment</label>
+        <div class="comment-wrap">
+          <textarea
+            class="comment-input"
+            id="comment"
+            name="comment"
+            placeholder="Your comment"
+            maxlength="1000"
+            rows="5"
+          ></textarea>
+          <span class="char-count" id="charCount">0/1000</span>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn" disabled>
+          Send Feedback
+        </button>
+      </form>
+    </div>
+
+    <!-- Thank you / redirect overlay -->
+    <div class="overlay" id="overlay" hidden>
+      <div class="overlay__card">
+        <div class="overlay__emoji" id="overlayEmoji">☕</div>
+        <h2 class="overlay__title" id="overlayTitle">Thank you!</h2>
+        <p class="overlay__text" id="overlayText"></p>
+        <button type="button" class="overlay__btn" id="overlayBtn" hidden>
+          Leave a Google Review
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
